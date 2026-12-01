@@ -1,0 +1,41 @@
+project_id: little-dreamer-blue-hole
+mode: checkpoint
+current_phase: dt-define
+requirements_version: 0.2
+gate_status: pending
+dt_handoff: pending
+sdlc_release: pending
+final_acceptance: pending
+confirmed:
+  - "The audience is elementary-school students."
+  - "The learning unit is everyday personal finance and introductory investing."
+  - "The game has two levels; each level has an interactive challenge, a score, and a key reward for passing."
+  - "The final experience should show learning progress."
+  - "The deliverable is a browser game deployable to the user's GitHub repository."
+  - "The user wants Blender 3D environments, characters, and animation after choosing a visual direction."
+  - "Do not generate style images yet; the user explicitly paused image production."
+  - "The game-design reward profile selected is Balanced: L=0.40, E=0.20, M=0.15, A=0.25."
+assumptions:
+  - "No formal student research or playtest evidence has been collected."
+  - "The existing browser quiz is a prior implementation, not an approved final gameplay concept."
+  - "The suggested guessing penalty (0.15), cognitive-overload penalty (0.10), no hard gates, and proposed observation measures are provisional defaults, not separately approved decisions."
+  - "No identifiable student data or analytics should be collected unless explicitly approved."
+open_questions:
+  - "Which elementary grade band and reading level should the game target?"
+  - "Approve or revise the draft problem statement and MVP boundary in project-brief.md."
+  - "Select the gameplay direction after the required game-design concept tournament."
+  - "Select a visual direction before generating or revising final Blender assets."
+  - "Decide whether Blender Toolkit add-on setup is required; its configured integration is not present."
+  - "Define a child-safe, consent-based playtest plan before collecting player evidence."
+artifacts:
+  brief: project-brief.md
+  decisions: decision-log.md
+  skills_audit: skill-application-audit.md
+  traceability: traceability.md
+required_tests: []
+passed_tests: []
+known_limitations:
+  - "The existing website uses CSS and JavaScript scenery; it does not display the Blender model."
+  - "The current Blender scene and GLB character are static and have no armature or authored animation."
+  - "The existing gameplay and score design has not been validated with children or educators."
+  - "The brief, gameplay tournament, visual direction, and release acceptance are not approved yet."
