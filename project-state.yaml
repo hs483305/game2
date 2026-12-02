@@ -1,7 +1,7 @@
 project_id: little-dreamer-blue-hole
 mode: checkpoint
-current_phase: dt-define
-requirements_version: 0.2
+current_phase: sdlc-build
+requirements_version: 0.3
 gate_status: pending
 dt_handoff: pending
 sdlc_release: pending
@@ -13,13 +13,15 @@ confirmed:
   - "The final experience should show learning progress."
   - "The deliverable is a browser game deployable to the user's GitHub repository."
   - "The user wants Blender 3D environments, characters, and animation after choosing a visual direction."
-  - "Do not generate style images yet; the user explicitly paused image production."
+  - "The user requested three image-generated visual directions; the final visual direction is still unselected and no final art/3D changes are in this learning-measurement increment."
   - "The game-design reward profile selected is Balanced: L=0.40, E=0.20, M=0.15, A=0.25."
+  - "On 2026-12-02 the user explicitly authorized a focused game update to separate game score from learning evidence and add before/after checks."
 assumptions:
   - "No formal student research or playtest evidence has been collected."
   - "The existing browser quiz is a prior implementation, not an approved final gameplay concept."
   - "The suggested guessing penalty (0.15), cognitive-overload penalty (0.10), no hard gates, and proposed observation measures are provisional defaults, not separately approved decisions."
   - "No identifiable student data or analytics should be collected unless explicitly approved."
+  - "The three-item before/after checks are a rough signal only, with one item per learning domain."
 open_questions:
   - "Which elementary grade band and reading level should the game target?"
   - "Approve or revise the draft problem statement and MVP boundary in project-brief.md."
@@ -32,10 +34,12 @@ artifacts:
   decisions: decision-log.md
   skills_audit: skill-application-audit.md
   traceability: traceability.md
+  learning_measurement: learning-measurement.md
 required_tests: []
 passed_tests: []
 known_limitations:
   - "The existing website uses CSS and JavaScript scenery; it does not display the Blender model."
   - "The current Blender scene and GLB character are static and have no armature or authored animation."
   - "The existing gameplay and score design has not been validated with children or educators."
+  - "Each before/after learning domain currently has one question; the measure is coarse and not a validated assessment."
   - "The brief, gameplay tournament, visual direction, and release acceptance are not approved yet."
