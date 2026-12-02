@@ -16,6 +16,7 @@ confirmed:
   - "The user requested three image-generated visual directions; the final visual direction is still unselected and no final art/3D changes are in this learning-measurement increment."
   - "The game-design reward profile selected is Balanced: L=0.40, E=0.20, M=0.15, A=0.25."
   - "On 2026-12-02 the user explicitly authorized a focused game update to separate game score from learning evidence and add before/after checks."
+  - "On 2026-12-02 the user asked to adapt the webpage to the Blender P1 diver starter kit; the protagonist is integrated on the homepage with its three authored animations."
 assumptions:
   - "No formal student research or playtest evidence has been collected."
   - "The existing browser quiz is a prior implementation, not an approved final gameplay concept."
@@ -38,8 +39,8 @@ artifacts:
 required_tests: []
 passed_tests: []
 known_limitations:
-  - "The existing website uses CSS and JavaScript scenery; it does not display the Blender model."
-  - "The current Blender scene and GLB character are static and have no armature or authored animation."
+  - "The homepage displays the Blender P1 protagonist, but the remaining environments use CSS scenery rather than Blender scenes."
+  - "The P1 protagonist has a rig and three animations, but the main environment remains CSS scenery and the 3D integration still needs browser review."
   - "The existing gameplay and score design has not been validated with children or educators."
   - "Each before/after learning domain currently has one question; the measure is coarse and not a validated assessment."
   - "The brief, gameplay tournament, visual direction, and release acceptance are not approved yet."

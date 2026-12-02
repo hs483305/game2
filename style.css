@@ -6,3 +6,18 @@
 .learning-stats strong{font-size:16px}
 .learning-stats span,.learning-stats small{display:block;line-height:1.65}
 .learning-stats small{margin-top:4px;color:#a9c6ca;font-size:10px}
+
+/* Blender protagonist viewer and animation selector */
+.diver-model{position:absolute;z-index:4;left:52%;top:25%;width:230px;height:350px;transform:translateX(-50%);background:transparent;--poster-color:transparent;opacity:0;transition:opacity .5s ease}
+.diver-model.is-ready{opacity:1}
+.diver-css-fallback{left:52%;top:48%;transition:opacity .35s ease,visibility .35s ease}
+.diver-css-fallback.is-hidden{opacity:0;visibility:hidden}
+.diver-controls{position:absolute;z-index:6;left:52%;bottom:8%;transform:translateX(-50%);display:flex;gap:6px;padding:5px;border:1px solid #d5ffff35;border-radius:999px;background:#062334b8;backdrop-filter:blur(8px);white-space:nowrap}
+.diver-controls[hidden]{display:none}
+.diver-controls button{border:1px solid transparent;border-radius:999px;padding:7px 11px;background:transparent;color:#d7f2ed;font:inherit;font-size:10px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.diver-controls button:hover:not(:disabled),.diver-controls button[aria-pressed=true]{background:#b0eee0;color:#102c38;border-color:#d4fff1}
+.diver-controls button:disabled{opacity:.48;cursor:wait}
+.diver-controls button:focus-visible{outline:2px solid #f4d28a;outline-offset:2px}
+@media(max-width:850px){.diver-model{width:205px;height:320px;top:24%}.diver-controls{bottom:7%}}
+@media(max-width:580px){.diver-model{width:178px;height:285px;top:18%;left:53%}.diver-controls{left:53%;bottom:5%;gap:3px;padding:4px}.diver-controls button{padding:7px 9px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.diver-model,.diver-css-fallback,.diver-controls button{transition:none}}

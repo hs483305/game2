@@ -10,7 +10,7 @@
 | N-007 分開呈現學習證據與遊戲分數 | FR-006 起點／結尾每個學習面向各一題；記錄遊戲首次作答；測驗不影響珍珠或鑰匙 | `game.js` assessment、firstTry、`renderLearningReport()` | 未執行；內容效度及兒童可讀性未驗證 | user requested; acceptance pending | implemented, unverified |
 | N-004 網頁部署 | NFR-001 可由 GitHub Pages 靜態發布 | `index.html`、`style.css`、`game.js`；GitHub Pages source 設為 main 根目錄 | Pages API 狀態曾回報 built | owner acceptance pending | deployed, runtime spot-check pending |
 | N-005 使用者選定視覺統一全案 | FR-004 依核准風格統一場景、角色與動畫 | 尚無核准風格；既有 CSS 主視覺與靜態 Blender 場景不一致 | 尚未驗證 | 必須由使用者選風格 | blocked by visual decision |
-| N-006 Blender 3D 及動畫 | FR-005 Blender 場景、骨架角色與動畫可整合到網頁 | 既有 `blender/blue_hole_scene.blend` 與 `assets/little_diver.glb`；無骨架／動畫，也未整合到遊戲 | 未執行 | 等玩法／視覺決策 | partial |
+| N-006 Blender 3D 及動畫 | FR-005 Blender 角色與動畫可整合到網頁 | `blender/game2_p1_export/game2_diver_p1.blend`、`assets/characters/game2_diver_p1.glb`；首頁 `model-viewer` 支援旋轉及待機／游泳／收集切換 | Blender 產生器已執行；瀏覽器呈現尚未檢視 | 主角套件已指定；整體視覺方向仍待選 | implemented, browser review pending |
 
 ## 驗證待辦（尚未執行）
 

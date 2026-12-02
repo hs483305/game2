@@ -7,6 +7,7 @@
   <meta name="description" content="跟著小潛潛探索藍洞，學會分配零用錢與認識投資風險。" />
   <title>小小夢魔・藍洞大冒險</title>
   <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -25,7 +26,13 @@
         <div class="coral coral-a">✿</div><div class="coral coral-b">✧</div><div class="coral coral-c">✽</div>
         <div class="jelly jelly-a"><b></b><i></i><i></i><i></i></div><div class="jelly jelly-b"><b></b><i></i><i></i></div>
         <div class="fish fish-a">◀</div><div class="fish fish-b">◀</div>
-        <div class="diver"><span class="diver-pack"></span><span class="diver-head"></span><span class="diver-body"></span><span class="diver-fin"></span><span class="bubble b1"></span><span class="bubble b2"></span></div>
+        <model-viewer id="heroDiver" class="diver-model" src="assets/characters/game2_diver_p1.glb" alt="小潛潛穿著黃色潛水衣、戴著頭盔並背著青綠色氧氣瓶，在藍洞中游動。可拖曳旋轉角色。" camera-controls touch-action="pan-y" autoplay animation-name="Diver_Idle_Loop" animation-crossfade-duration="350" camera-orbit="180deg 78deg auto" camera-target="0m 1.45m 0m" field-of-view="30deg" environment-image="neutral" exposure="1.15" shadow-intensity="0.65" interaction-prompt="none" loading="eager"></model-viewer>
+        <div class="diver diver-css-fallback" aria-hidden="true"><span class="diver-pack"></span><span class="diver-head"></span><span class="diver-body"></span><span class="diver-fin"></span><span class="bubble b1"></span><span class="bubble b2"></span></div>
+        <div class="diver-controls" role="group" aria-label="切換小潛潛動作" hidden>
+          <button type="button" data-diver-animation="Diver_Idle_Loop" aria-pressed="true" disabled>待機</button>
+          <button type="button" data-diver-animation="Diver_Swim_Loop" aria-pressed="false" disabled>游泳</button>
+          <button type="button" data-diver-animation="Diver_Collect" aria-pressed="false" disabled>收集</button>
+        </div>
         <div class="depth-label">BLUE HOLE <span>01 — 02</span></div>
       </div>
       <div class="hero-copy">
@@ -53,6 +60,7 @@
 
   <div class="modal-backdrop" id="modal" hidden><section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-modal" id="closeModal" aria-label="關閉">×</button><div class="modal-progress"><span id="modalStage">第一關・互動挑戰</span><span id="roundLabel">第 1 / 3 題</span></div><div class="progress-track"><i id="progressFill"></i></div><div id="gameContent"></div></section></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="diver.js"></script>
   <script src="game.js"></script>
 </body>
 </html>
